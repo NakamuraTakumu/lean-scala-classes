@@ -1,0 +1,16 @@
+name = "objectclass"
+defaultTargets = ["ObjectClass"]
+
+# ObjectClassTests が使う。ObjectClass 本体は Lean の標準ライブラリだけに依存する。
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "ObjectClass"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "ObjectClassTests"
+srcDir = "lean"
